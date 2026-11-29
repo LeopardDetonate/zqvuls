@@ -1,0 +1,23 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Quant Trading System - Core Dependencies
+pyyaml>=6.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Technical Analysis
+ta>=0.10.0
+
+# Regime-Switching Strategy (Instruct.md)
+yfinance>=0.2.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+scikit-optimize>=0.9.0
+pytz>=2023.3
+
+# Cross-platform process management (used by scripts/force_cleanup.py)
+psutil>=5.9.0
+
+# Tick data storage
+pyarrow>=15.0.0            # tick Parquet store (order-flow research)
+plotly>=5.18.0             # research viewers (orderflow_viewer, kalman_sim)
+dash>=2.14.0               # research viewers (orderflow_viewer, kalman_sim)
